@@ -1,0 +1,15 @@
+{
+  "name": "bagent",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.52.7",
+    "chalk": "^4.1.2",
+    "readline-sync": "^1.4.10",
+    "node-fetch": "^3.3.2"
+  }
+}
